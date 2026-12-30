@@ -1,0 +1,2576 @@
+{
+  "tracks": {
+    "React.js": [
+      {
+        "title": "React Fundamentals",
+        "topics": [
+          "What is React and why use it?",
+          "SPA vs MPA",
+          "Virtual DOM",
+          "Real DOM vs Virtual DOM",
+          "Reconciliation",
+          "React rendering process",
+          "JSX",
+          "Components",
+          "Functional components",
+          "Component composition",
+          "Props",
+          "State",
+          "One-way data flow",
+          "Declarative vs imperative programming"
+        ]
+      },
+      {
+        "title": "React Hooks",
+        "topics": [
+          "useState",
+          "useEffect",
+          "useContext",
+          "useRef",
+          "useMemo",
+          "useCallback",
+          "useReducer",
+          "Custom hooks",
+          "Rules of hooks",
+          "Hook execution order",
+          "Dependency arrays",
+          "Cleanup functions",
+          "Stale closures",
+          "Hook performance optimization"
+        ]
+      },
+      {
+        "title": "Component Lifecycle and Rendering",
+        "topics": [
+          "Component mounting",
+          "Updating and unmounting",
+          "Rendering vs re-rendering",
+          "React StrictMode",
+          "State batching",
+          "Automatic batching",
+          "State updates and asynchronous behavior",
+          "Conditional rendering",
+          "Lists and keys",
+          "Controlled vs uncontrolled components",
+          "Component communication",
+          "Lifting state up"
+        ]
+      },
+      {
+        "title": "State Management",
+        "topics": [
+          "Local state",
+          "Global state",
+          "Context API",
+          "Redux fundamentals",
+          "Redux Toolkit",
+          "createSlice",
+          "configureStore",
+          "useSelector",
+          "useDispatch",
+          "Async thunks",
+          "Middleware",
+          "RTK Query",
+          "Zustand fundamentals",
+          "Server state vs client state",
+          "State normalization"
+        ]
+      },
+      {
+        "title": "React Advanced Concepts",
+        "topics": [
+          "Higher-order components",
+          "Render props",
+          "Compound components",
+          "Error boundaries",
+          "Portals",
+          "Suspense",
+          "Lazy loading",
+          "Code splitting",
+          "Concurrent rendering",
+          "Transitions",
+          "useTransition",
+          "useDeferredValue",
+          "useSyncExternalStore",
+          "Forwarding refs",
+          "Refs and imperative handles",
+          "React Server Components fundamentals"
+        ]
+      },
+      {
+        "title": "React Performance",
+        "topics": [
+          "React.memo",
+          "useMemo vs useCallback",
+          "Avoiding unnecessary re-renders",
+          "Component profiling",
+          "React DevTools",
+          "Virtualization",
+          "Infinite scrolling",
+          "Pagination",
+          "Large list optimization",
+          "Lazy loading",
+          "Bundle optimization",
+          "Memory leak prevention",
+          "Rendering bottlenecks"
+        ]
+      },
+      {
+        "title": "React Practical Development",
+        "topics": [
+          "Forms and validations",
+          "React Router",
+          "Nested routes",
+          "Protected routes",
+          "API integration",
+          "Authentication",
+          "Authorization",
+          "File uploads",
+          "Error handling",
+          "Loading states",
+          "Search and filtering",
+          "Debouncing and throttling",
+          "Reusable components",
+          "Dynamic forms",
+          "Role-based UI"
+        ]
+      },
+      {
+        "title": "React Testing",
+        "topics": [
+          "Unit testing",
+          "Integration testing",
+          "Jest",
+          "Vitest",
+          "React Testing Library",
+          "Mocking API calls",
+          "Component testing",
+          "Testing hooks",
+          "Testing asynchronous operations",
+          "End-to-end testing fundamentals",
+          "Playwright / Cypress"
+        ]
+      },
+      {
+        "title": "React Interview Preparation",
+        "topics": [
+          "React output questions",
+          "Hooks interview questions",
+          "Rendering scenarios",
+          "Performance scenarios",
+          "State management questions",
+          "Debugging scenarios",
+          "Machine coding",
+          "Component design questions",
+          "Real-world architecture questions"
+        ]
+      }
+    ],
+    "Micro-frontends": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What are micro-frontends?",
+          "Monolithic frontend vs micro-frontends",
+          "Why micro-frontends?",
+          "Benefits and disadvantages",
+          "When to use micro-frontends",
+          "Independent development",
+          "Independent deployment",
+          "Team ownership"
+        ]
+      },
+      {
+        "title": "Architecture",
+        "topics": [
+          "Micro-frontend architecture",
+          "Host application",
+          "Remote application",
+          "Shell application",
+          "Module Federation",
+          "Webpack Module Federation",
+          "Runtime integration",
+          "Build-time integration",
+          "Route-based integration",
+          "Component-based integration"
+        ]
+      },
+      {
+        "title": "Module Federation",
+        "topics": [
+          "Host and remote configuration",
+          "Exposes",
+          "Remotes",
+          "Shared dependencies",
+          "Singleton dependencies",
+          "Version mismatches",
+          "Dynamic remote loading",
+          "Remote entry files",
+          "Runtime dependency resolution",
+          "Error handling for failed remotes"
+        ]
+      },
+      {
+        "title": "Communication",
+        "topics": [
+          "Custom events",
+          "Event bus",
+          "Shared state",
+          "Props-based communication",
+          "Cross-application communication",
+          "Browser events",
+          "URL-based communication",
+          "Authentication sharing"
+        ]
+      },
+      {
+        "title": "Advanced Concepts",
+        "topics": [
+          "Independent routing",
+          "Shared libraries",
+          "Design systems",
+          "CSS isolation",
+          "Shadow DOM",
+          "Dependency management",
+          "Performance optimization",
+          "Lazy loading",
+          "Error boundaries",
+          "Version compatibility",
+          "Deployment strategies"
+        ]
+      },
+      {
+        "title": "Real-World Scenarios",
+        "topics": [
+          "Remote application fails to load",
+          "Shared React version mismatch",
+          "Duplicate dependencies",
+          "Authentication synchronization",
+          "Cross-micro-frontend communication",
+          "Independent deployments",
+          "Debugging remote applications",
+          "Production monitoring"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Micro-frontends vs monolith",
+          "Module Federation internals",
+          "Host vs remote",
+          "Shared dependency problems",
+          "Architecture design",
+          "Deployment scenarios",
+          "Performance trade-offs"
+        ]
+      }
+    ],
+    "Node.js": [
+      {
+        "title": "Node.js Fundamentals",
+        "topics": [
+          "What is Node.js?",
+          "Node.js architecture",
+          "V8 engine",
+          "libuv",
+          "Single-threaded JavaScript execution",
+          "Event-driven architecture",
+          "Non-blocking I/O",
+          "Blocking vs non-blocking",
+          "Node.js vs browser JavaScript",
+          "Node.js runtime"
+        ]
+      },
+      {
+        "title": "Core Modules",
+        "topics": [
+          "fs",
+          "path",
+          "http",
+          "https",
+          "events",
+          "os",
+          "crypto",
+          "stream",
+          "buffer",
+          "util",
+          "process",
+          "timers"
+        ]
+      },
+      {
+        "title": "Modules and Package Management",
+        "topics": [
+          "CommonJS",
+          "ES Modules",
+          "require vs import",
+          "module.exports vs exports",
+          "package.json",
+          "package-lock.json",
+          "npm",
+          "yarn",
+          "Semantic versioning",
+          "Dependency management",
+          "npm scripts"
+        ]
+      },
+      {
+        "title": "Asynchronous Programming",
+        "topics": [
+          "Callbacks",
+          "Promises",
+          "Async/await",
+          "Event loop",
+          "Timers",
+          "Microtask queue",
+          "Macrotask queue",
+          "Event emitters",
+          "Error propagation",
+          "Promise concurrency",
+          "Handling parallel operations"
+        ]
+      },
+      {
+        "title": "Express.js",
+        "topics": [
+          "What is Express?",
+          "Creating a server",
+          "Routing",
+          "Route parameters",
+          "Query parameters",
+          "Request and response objects",
+          "Middleware",
+          "Custom middleware",
+          "Error-handling middleware",
+          "Router",
+          "Request validation",
+          "Centralized error handling"
+        ]
+      },
+      {
+        "title": "Backend Development",
+        "topics": [
+          "MVC architecture",
+          "Controller",
+          "Service layer",
+          "Repository pattern",
+          "DTOs",
+          "Dependency injection",
+          "Configuration management",
+          "Environment variables",
+          "Logging",
+          "Authentication",
+          "Authorization",
+          "File handling",
+          "Background jobs"
+        ]
+      },
+      {
+        "title": "Node.js Advanced",
+        "topics": [
+          "Streams",
+          "Buffers",
+          "Piping",
+          "Backpressure",
+          "Worker threads",
+          "Child processes",
+          "Clustering",
+          "Event loop internals",
+          "Memory management",
+          "Garbage collection",
+          "Memory leaks",
+          "Performance profiling"
+        ]
+      },
+      {
+        "title": "Security",
+        "topics": [
+          "Input validation",
+          "SQL injection prevention",
+          "XSS",
+          "CSRF",
+          "CORS",
+          "Rate limiting",
+          "Helmet",
+          "Password hashing",
+          "JWT",
+          "Secrets management",
+          "Secure HTTP headers"
+        ]
+      },
+      {
+        "title": "Node.js Testing",
+        "topics": [
+          "Unit testing",
+          "Integration testing",
+          "Jest",
+          "Vitest",
+          "Supertest",
+          "Mocking",
+          "API testing",
+          "Test coverage"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Node.js internals",
+          "Event loop output questions",
+          "Middleware scenarios",
+          "Streams",
+          "Memory leaks",
+          "Scaling",
+          "Error handling",
+          "Performance scenarios"
+        ]
+      }
+    ],
+    "REST APIs": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is an API?",
+          "What is REST?",
+          "REST architectural principles",
+          "REST vs SOAP",
+          "REST vs GraphQL",
+          "Client-server architecture",
+          "Statelessness",
+          "Resource-based architecture",
+          "JSON",
+          "HTTP protocol"
+        ]
+      },
+      {
+        "title": "HTTP Fundamentals",
+        "topics": [
+          "HTTP methods",
+          "GET",
+          "POST",
+          "PUT",
+          "PATCH",
+          "DELETE",
+          "HTTP headers",
+          "Request body",
+          "Query parameters",
+          "Path parameters",
+          "HTTP status codes",
+          "Content types",
+          "MIME types",
+          "HTTP vs HTTPS"
+        ]
+      },
+      {
+        "title": "API Design",
+        "topics": [
+          "Resource naming",
+          "Endpoint design",
+          "CRUD operations",
+          "API versioning",
+          "Pagination",
+          "Filtering",
+          "Sorting",
+          "Searching",
+          "Response structure",
+          "Error response design",
+          "Idempotency",
+          "HATEOAS fundamentals"
+        ]
+      },
+      {
+        "title": "Authentication and Security",
+        "topics": [
+          "Authentication vs authorization",
+          "Basic authentication",
+          "Bearer tokens",
+          "JWT",
+          "OAuth 2.0",
+          "API keys",
+          "Refresh tokens",
+          "CORS",
+          "Rate limiting",
+          "Request validation",
+          "HTTPS",
+          "API security best practices"
+        ]
+      },
+      {
+        "title": "Advanced REST APIs",
+        "topics": [
+          "File uploads",
+          "Multipart requests",
+          "Bulk APIs",
+          "Batch processing",
+          "Webhooks",
+          "Retry mechanisms",
+          "Idempotency keys",
+          "Caching",
+          "ETags",
+          "Conditional requests",
+          "API documentation",
+          "OpenAPI / Swagger"
+        ]
+      },
+      {
+        "title": "Real-World Scenarios",
+        "topics": [
+          "API timeout",
+          "Duplicate requests",
+          "Partial failures",
+          "Retry handling",
+          "Large response handling",
+          "API version compatibility",
+          "Slow APIs",
+          "Rate limit exceeded",
+          "Concurrent API requests"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "PUT vs PATCH",
+          "POST vs PUT",
+          "Status code scenarios",
+          "Idempotency",
+          "REST design",
+          "Authentication scenarios",
+          "Pagination design",
+          "API optimization"
+        ]
+      }
+    ],
+    "TypeORM": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is ORM?",
+          "ORM vs raw SQL",
+          "TypeORM architecture",
+          "Entities",
+          "DataSource",
+          "Repository",
+          "EntityManager",
+          "Active Record vs Data Mapper",
+          "Database connection"
+        ]
+      },
+      {
+        "title": "Entity Design",
+        "topics": [
+          "Entity decorators",
+          "Primary columns",
+          "Generated columns",
+          "Column types",
+          "Nullable columns",
+          "Default values",
+          "CreateDateColumn",
+          "UpdateDateColumn",
+          "DeleteDateColumn",
+          "Entity relationships"
+        ]
+      },
+      {
+        "title": "Relationships",
+        "topics": [
+          "One-to-one",
+          "One-to-many",
+          "Many-to-one",
+          "Many-to-many",
+          "JoinColumn",
+          "JoinTable",
+          "Foreign keys",
+          "Cascade operations",
+          "Eager loading",
+          "Lazy loading",
+          "Relation loading"
+        ]
+      },
+      {
+        "title": "CRUD",
+        "topics": [
+          "save()",
+          "insert()",
+          "update()",
+          "delete()",
+          "remove()",
+          "find()",
+          "findOne()",
+          "findBy()",
+          "findOneBy()",
+          "findAndCount()",
+          "QueryBuilder"
+        ]
+      },
+      {
+        "title": "Advanced Queries",
+        "topics": [
+          "Select queries",
+          "Where conditions",
+          "Joins",
+          "Subqueries",
+          "Aggregations",
+          "Group By",
+          "Order By",
+          "Pagination",
+          "Transactions",
+          "Raw queries",
+          "Query parameters",
+          "Query optimization"
+        ]
+      },
+      {
+        "title": "Migrations",
+        "topics": [
+          "Creating migrations",
+          "Running migrations",
+          "Reverting migrations",
+          "Schema synchronization",
+          "Migration conflicts",
+          "Production migrations",
+          "Database versioning"
+        ]
+      },
+      {
+        "title": "Advanced Concepts",
+        "topics": [
+          "Transactions",
+          "Isolation levels",
+          "Entity lifecycle hooks",
+          "Subscribers",
+          "Custom repositories",
+          "Connection pooling",
+          "N+1 query problem",
+          "Soft deletes",
+          "Query logging",
+          "Performance optimization"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Entity relationships",
+          "Repository vs EntityManager",
+          "QueryBuilder scenarios",
+          "Transactions",
+          "Lazy vs eager loading",
+          "Migration scenarios",
+          "N+1 problems",
+          "Database optimization"
+        ]
+      }
+    ],
+    "SQL": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is SQL?",
+          "Relational databases",
+          "Tables, rows, columns",
+          "Primary keys",
+          "Foreign keys",
+          "Constraints",
+          "Data types",
+          "NULL values",
+          "DDL, DML, DQL, DCL, TCL"
+        ]
+      },
+      {
+        "title": "SQL Queries",
+        "topics": [
+          "SELECT",
+          "INSERT",
+          "UPDATE",
+          "DELETE",
+          "WHERE",
+          "DISTINCT",
+          "ORDER BY",
+          "GROUP BY",
+          "HAVING",
+          "LIMIT",
+          "OFFSET",
+          "BETWEEN",
+          "IN",
+          "LIKE",
+          "IS NULL",
+          "CASE WHEN"
+        ]
+      },
+      {
+        "title": "Joins",
+        "topics": [
+          "INNER JOIN",
+          "LEFT JOIN",
+          "RIGHT JOIN",
+          "FULL OUTER JOIN",
+          "CROSS JOIN",
+          "SELF JOIN",
+          "Multiple table joins",
+          "Join conditions",
+          "Join vs subquery"
+        ]
+      },
+      {
+        "title": "Functions",
+        "topics": [
+          "Aggregate functions",
+          "COUNT",
+          "SUM",
+          "AVG",
+          "MIN",
+          "MAX",
+          "String functions",
+          "Date functions",
+          "Numeric functions",
+          "Conversion functions",
+          "NULL handling functions"
+        ]
+      },
+      {
+        "title": "Advanced SQL",
+        "topics": [
+          "Subqueries",
+          "Correlated subqueries",
+          "Common Table Expressions",
+          "Recursive CTEs",
+          "Window functions",
+          "ROW_NUMBER",
+          "RANK",
+          "DENSE_RANK",
+          "LEAD",
+          "LAG",
+          "PARTITION BY",
+          "OVER clause",
+          "UNION",
+          "UNION ALL",
+          "INTERSECT",
+          "EXCEPT"
+        ]
+      },
+      {
+        "title": "Database Design",
+        "topics": [
+          "Normalization",
+          "1NF",
+          "2NF",
+          "3NF",
+          "BCNF",
+          "Denormalization",
+          "ER diagrams",
+          "Relationships",
+          "Referential integrity",
+          "Indexing"
+        ]
+      },
+      {
+        "title": "Transactions",
+        "topics": [
+          "ACID properties",
+          "COMMIT",
+          "ROLLBACK",
+          "SAVEPOINT",
+          "Isolation levels",
+          "Dirty reads",
+          "Non-repeatable reads",
+          "Phantom reads",
+          "Deadlocks",
+          "Concurrency"
+        ]
+      },
+      {
+        "title": "Query Optimization",
+        "topics": [
+          "Indexes",
+          "Clustered vs non-clustered indexes",
+          "Composite indexes",
+          "Covering indexes",
+          "Query execution plans",
+          "EXPLAIN",
+          "Query optimization",
+          "Full table scans",
+          "Slow queries",
+          "Index trade-offs"
+        ]
+      },
+      {
+        "title": "SQL Coding Practice",
+        "topics": [
+          "Second-highest salary",
+          "Nth-highest salary",
+          "Duplicate records",
+          "Remove duplicate records",
+          "Department-wise highest salary",
+          "Employees without managers",
+          "Find missing records",
+          "Running totals",
+          "Top N per group",
+          "Consecutive records",
+          "Ranking problems",
+          "Complex joins"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "SQL output questions",
+          "Join scenarios",
+          "Window function problems",
+          "Indexing scenarios",
+          "Transaction scenarios",
+          "Query optimization questions"
+        ]
+      }
+    ],
+    "MySQL": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "MySQL architecture",
+          "MySQL server",
+          "Storage engines",
+          "InnoDB",
+          "MyISAM",
+          "Database creation",
+          "Table creation",
+          "Data types",
+          "Constraints",
+          "Primary and foreign keys"
+        ]
+      },
+      {
+        "title": "SQL in MySQL",
+        "topics": [
+          "CRUD operations",
+          "Joins",
+          "Subqueries",
+          "Aggregations",
+          "Views",
+          "Stored procedures",
+          "Functions",
+          "Triggers",
+          "Events",
+          "Cursors"
+        ]
+      },
+      {
+        "title": "Indexing and Storage",
+        "topics": [
+          "B-tree indexes",
+          "Composite indexes",
+          "Unique indexes",
+          "Full-text indexes",
+          "Clustered indexes",
+          "Secondary indexes",
+          "Index selection",
+          "Storage structures"
+        ]
+      },
+      {
+        "title": "Transactions and Concurrency",
+        "topics": [
+          "ACID",
+          "InnoDB transactions",
+          "Isolation levels",
+          "Locks",
+          "Row-level locking",
+          "Table-level locking",
+          "Deadlocks",
+          "MVCC",
+          "Consistent reads"
+        ]
+      },
+      {
+        "title": "Performance and Administration",
+        "topics": [
+          "EXPLAIN",
+          "Query optimization",
+          "Slow query logs",
+          "Connection pooling",
+          "Backup and restore",
+          "Replication",
+          "Read replicas",
+          "Partitioning",
+          "Monitoring",
+          "Database security"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "MySQL architecture",
+          "InnoDB vs MyISAM",
+          "Index scenarios",
+          "Deadlock scenarios",
+          "Query optimization",
+          "Replication",
+          "Transactions"
+        ]
+      }
+    ],
+    "MongoDB": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is MongoDB?",
+          "SQL vs NoSQL",
+          "Document database",
+          "BSON",
+          "Collections",
+          "Documents",
+          "ObjectId",
+          "Schema design",
+          "Flexible schema"
+        ]
+      },
+      {
+        "title": "CRUD",
+        "topics": [
+          "insertOne()",
+          "insertMany()",
+          "find()",
+          "findOne()",
+          "updateOne()",
+          "updateMany()",
+          "replaceOne()",
+          "deleteOne()",
+          "deleteMany()",
+          "Upsert",
+          "Projection",
+          "Sorting",
+          "Pagination"
+        ]
+      },
+      {
+        "title": "Query Operators",
+        "topics": [
+          "Comparison operators",
+          "Logical operators",
+          "Element operators",
+          "Array operators",
+          "Evaluation operators",
+          "$in",
+          "$nin",
+          "$exists",
+          "$regex",
+          "$elemMatch",
+          "$and",
+          "$or"
+        ]
+      },
+      {
+        "title": "Aggregation Framework",
+        "topics": [
+          "Aggregation pipeline",
+          "$match",
+          "$project",
+          "$group",
+          "$sort",
+          "$limit",
+          "$skip",
+          "$lookup",
+          "$unwind",
+          "$addFields",
+          "$count",
+          "$facet",
+          "Pipeline optimization"
+        ]
+      },
+      {
+        "title": "Schema and Relationships",
+        "topics": [
+          "Embedding vs referencing",
+          "One-to-one relationships",
+          "One-to-many relationships",
+          "Many-to-many relationships",
+          "Schema validation",
+          "Data modeling",
+          "Denormalization",
+          "Document size considerations"
+        ]
+      },
+      {
+        "title": "Advanced MongoDB",
+        "topics": [
+          "Indexes",
+          "Compound indexes",
+          "Multikey indexes",
+          "Text indexes",
+          "TTL indexes",
+          "Transactions",
+          "Replica sets",
+          "Sharding",
+          "Change streams",
+          "Read/write concerns",
+          "Aggregation optimization"
+        ]
+      },
+      {
+        "title": "Mongoose",
+        "topics": [
+          "Schemas",
+          "Models",
+          "Documents",
+          "Middleware",
+          "Validation",
+          "Population",
+          "Virtuals",
+          "Hooks",
+          "Transactions",
+          "Query methods"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "SQL vs MongoDB",
+          "Embedding vs referencing",
+          "Aggregation scenarios",
+          "Indexing",
+          "Transactions",
+          "Sharding",
+          "Schema design"
+        ]
+      }
+    ],
+    "AWS": [
+      {
+        "title": "Cloud Fundamentals",
+        "topics": [
+          "What is cloud computing?",
+          "IaaS, PaaS, SaaS",
+          "Public, private and hybrid cloud",
+          "Regions and availability zones",
+          "Scalability",
+          "High availability",
+          "Fault tolerance",
+          "Pay-as-you-go model",
+          "Shared responsibility model"
+        ]
+      },
+      {
+        "title": "IAM",
+        "topics": [
+          "IAM users",
+          "Groups",
+          "Roles",
+          "Policies",
+          "Permissions",
+          "Least privilege",
+          "Access keys",
+          "Temporary credentials",
+          "Identity-based policies",
+          "Resource-based policies"
+        ]
+      },
+      {
+        "title": "Compute",
+        "topics": [
+          "EC2",
+          "Instance types",
+          "AMIs",
+          "Security groups",
+          "Key pairs",
+          "Auto Scaling",
+          "Load Balancers",
+          "Lambda",
+          "Serverless computing",
+          "ECS and EKS fundamentals"
+        ]
+      },
+      {
+        "title": "Storage",
+        "topics": [
+          "S3",
+          "Buckets",
+          "Objects",
+          "Bucket policies",
+          "Versioning",
+          "Lifecycle policies",
+          "Encryption",
+          "EBS",
+          "EFS",
+          "Storage classes"
+        ]
+      },
+      {
+        "title": "Databases",
+        "topics": [
+          "RDS",
+          "MySQL on RDS",
+          "Aurora",
+          "DynamoDB",
+          "NoSQL fundamentals",
+          "Backups",
+          "Replication",
+          "Read replicas"
+        ]
+      },
+      {
+        "title": "Networking",
+        "topics": [
+          "VPC",
+          "Subnets",
+          "Route tables",
+          "Internet gateways",
+          "NAT gateways",
+          "Security groups",
+          "Network ACLs",
+          "DNS",
+          "Route 53",
+          "CloudFront",
+          "API Gateway"
+        ]
+      },
+      {
+        "title": "Monitoring and Security",
+        "topics": [
+          "CloudWatch",
+          "CloudTrail",
+          "AWS Config",
+          "Secrets Manager",
+          "Systems Manager",
+          "KMS",
+          "Encryption",
+          "Logging",
+          "Monitoring",
+          "Auditing"
+        ]
+      },
+      {
+        "title": "Deployment and DevOps",
+        "topics": [
+          "Elastic Beanstalk",
+          "Lambda deployment",
+          "ECS deployment",
+          "ECR",
+          "CodePipeline",
+          "CodeBuild",
+          "CodeDeploy",
+          "Infrastructure as Code",
+          "CloudFormation",
+          "Terraform fundamentals"
+        ]
+      },
+      {
+        "title": "Real-World Scenarios",
+        "topics": [
+          "Deploy React application",
+          "Deploy Node.js API",
+          "Connect application to RDS",
+          "Store files in S3",
+          "Configure IAM permissions",
+          "Configure HTTPS",
+          "Handle traffic spikes",
+          "Monitor production applications",
+          "Secure environment variables"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "EC2 vs Lambda",
+          "S3 vs EBS",
+          "RDS vs DynamoDB",
+          "IAM roles vs users",
+          "VPC architecture",
+          "Load balancing",
+          "Auto Scaling",
+          "High availability",
+          "Cost optimization"
+        ]
+      }
+    ],
+    "Microsoft Fabric": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is Microsoft Fabric?",
+          "Unified analytics platform",
+          "SaaS architecture",
+          "Fabric workloads",
+          "Fabric capacity",
+          "Workspaces",
+          "Items",
+          "OneLake architecture",
+          "Fabric vs Power BI",
+          "Fabric vs Azure data services"
+        ]
+      },
+      {
+        "title": "Fabric Workloads",
+        "topics": [
+          "Data Engineering",
+          "Data Factory",
+          "Data Science",
+          "Data Warehouse",
+          "Real-Time Intelligence",
+          "Power BI",
+          "Data Activator",
+          "Workload integration"
+        ]
+      },
+      {
+        "title": "Data Engineering",
+        "topics": [
+          "Lakehouse",
+          "Spark",
+          "Notebooks",
+          "Data pipelines",
+          "Data transformation",
+          "Delta Lake",
+          "Delta tables",
+          "Schema evolution",
+          "Medallion architecture",
+          "Bronze, Silver and Gold layers"
+        ]
+      },
+      {
+        "title": "Data Factory",
+        "topics": [
+          "Data pipelines",
+          "Copy activity",
+          "Dataflows Gen2",
+          "Data sources",
+          "Data destinations",
+          "Scheduling",
+          "Pipeline parameters",
+          "Variables",
+          "Error handling",
+          "Monitoring"
+        ]
+      },
+      {
+        "title": "Data Warehouse",
+        "topics": [
+          "Fabric Warehouse",
+          "Warehouse architecture",
+          "Tables",
+          "Views",
+          "Stored procedures",
+          "T-SQL",
+          "Data loading",
+          "Query optimization",
+          "Warehouse security"
+        ]
+      },
+      {
+        "title": "Fabric Administration",
+        "topics": [
+          "Workspaces",
+          "Capacity management",
+          "Permissions",
+          "Workspace roles",
+          "Deployment pipelines",
+          "Monitoring",
+          "Governance",
+          "Data lineage",
+          "Sensitivity labels"
+        ]
+      },
+      {
+        "title": "Real-World Scenarios",
+        "topics": [
+          "Build an end-to-end data pipeline",
+          "Load data into a Lakehouse",
+          "Transform raw data",
+          "Build a Warehouse",
+          "Connect Power BI",
+          "Monitor pipeline failures",
+          "Manage workspace permissions"
+        ]
+      }
+    ],
+    "Fabric SQL": [
+      {
+        "title": "SQL Fundamentals in Fabric",
+        "topics": [
+          "T-SQL basics",
+          "SELECT statements",
+          "INSERT",
+          "UPDATE",
+          "DELETE",
+          "CREATE TABLE",
+          "ALTER TABLE",
+          "DROP TABLE",
+          "Data types",
+          "Constraints"
+        ]
+      },
+      {
+        "title": "Fabric SQL Analytics",
+        "topics": [
+          "SQL analytics endpoint",
+          "Fabric Warehouse SQL endpoint",
+          "Lakehouse SQL endpoint",
+          "Warehouse vs Lakehouse",
+          "Read-only vs read/write capabilities",
+          "Querying Delta tables",
+          "Cross-database queries",
+          "Views"
+        ]
+      },
+      {
+        "title": "Advanced SQL",
+        "topics": [
+          "Joins",
+          "Subqueries",
+          "CTEs",
+          "Window functions",
+          "Aggregations",
+          "Stored procedures",
+          "Functions",
+          "Query optimization",
+          "Execution plans"
+        ]
+      },
+      {
+        "title": "Fabric-Specific Concepts",
+        "topics": [
+          "Direct Lake",
+          "SQL endpoint synchronization",
+          "Delta Lake",
+          "Data types compatibility",
+          "OneLake integration",
+          "Shortcuts",
+          "Data ingestion",
+          "Warehouse loading"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Lakehouse vs Warehouse",
+          "SQL analytics endpoint",
+          "Direct Lake",
+          "SQL endpoint limitations",
+          "Data loading scenarios",
+          "Query optimization"
+        ]
+      }
+    ],
+    "OneLake": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is OneLake?",
+          "OneLake architecture",
+          "Unified data lake",
+          "Tenant-level storage",
+          "Workspaces",
+          "Lakehouses",
+          "Warehouses",
+          "OneLake vs ADLS Gen2",
+          "Delta Lake"
+        ]
+      },
+      {
+        "title": "Storage and Data Access",
+        "topics": [
+          "Files",
+          "Tables",
+          "Delta tables",
+          "Shortcuts",
+          "OneLake paths",
+          "ABFS paths",
+          "Data access",
+          "Storage organization",
+          "Data sharing"
+        ]
+      },
+      {
+        "title": "Integration",
+        "topics": [
+          "Fabric workloads",
+          "Power BI integration",
+          "Lakehouse integration",
+          "Warehouse integration",
+          "Spark integration",
+          "External data sources",
+          "OneLake APIs",
+          "Data movement"
+        ]
+      },
+      {
+        "title": "Governance and Security",
+        "topics": [
+          "Access permissions",
+          "Workspace roles",
+          "OneLake security",
+          "Data governance",
+          "Data lineage",
+          "Data discovery",
+          "Data sharing",
+          "Data protection"
+        ]
+      },
+      {
+        "title": "Practical Scenarios",
+        "topics": [
+          "Access files in OneLake",
+          "Create shortcuts",
+          "Query Delta tables",
+          "Share data across workspaces",
+          "Integrate OneLake with Power BI",
+          "Troubleshoot access issues"
+        ]
+      }
+    ],
+    "Power BI": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is Power BI?",
+          "Power BI Desktop",
+          "Power BI Service",
+          "Power BI Mobile",
+          "Power BI architecture",
+          "Reports",
+          "Dashboards",
+          "Semantic models",
+          "Workspaces",
+          "Datasets and reports"
+        ]
+      },
+      {
+        "title": "Data Connectivity",
+        "topics": [
+          "Import mode",
+          "DirectQuery",
+          "Direct Lake",
+          "Live connection",
+          "Data sources",
+          "Gateways",
+          "Scheduled refresh",
+          "Incremental refresh",
+          "Composite models"
+        ]
+      },
+      {
+        "title": "Power Query",
+        "topics": [
+          "Power Query Editor",
+          "Data transformation",
+          "Data cleaning",
+          "Merge queries",
+          "Append queries",
+          "Pivot",
+          "Unpivot",
+          "M language",
+          "Parameters",
+          "Query folding"
+        ]
+      },
+      {
+        "title": "Data Modeling",
+        "topics": [
+          "Relationships",
+          "Cardinality",
+          "Cross-filter direction",
+          "Star schema",
+          "Snowflake schema",
+          "Fact tables",
+          "Dimension tables",
+          "Role-playing dimensions",
+          "Many-to-many relationships"
+        ]
+      },
+      {
+        "title": "DAX",
+        "topics": [
+          "Calculated columns",
+          "Measures",
+          "Calculated tables",
+          "Row context",
+          "Filter context",
+          "Context transition",
+          "CALCULATE",
+          "FILTER",
+          "ALL",
+          "ALLEXCEPT",
+          "RELATED",
+          "SUMX",
+          "COUNTX",
+          "Time intelligence",
+          "Variables",
+          "Evaluation context"
+        ]
+      },
+      {
+        "title": "Visualizations",
+        "topics": [
+          "Charts",
+          "Tables",
+          "Matrix",
+          "Slicers",
+          "Filters",
+          "Drill-through",
+          "Tooltips",
+          "Bookmarks",
+          "Conditional formatting",
+          "Custom visuals",
+          "Report interactions"
+        ]
+      },
+      {
+        "title": "Advanced Power BI",
+        "topics": [
+          "Row-level security",
+          "Object-level security",
+          "Performance analyzer",
+          "DAX optimization",
+          "Model optimization",
+          "Deployment pipelines",
+          "Semantic model security",
+          "Fabric integration",
+          "Direct Lake architecture"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Import vs DirectQuery",
+          "Direct Lake vs DirectQuery",
+          "DAX scenarios",
+          "Filter context",
+          "Data modeling",
+          "RLS",
+          "Performance optimization"
+        ]
+      }
+    ],
+    "Git": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "Version control",
+          "Git vs GitHub",
+          "Repository",
+          "Working directory",
+          "Staging area",
+          "Commit",
+          "Branch",
+          "HEAD",
+          ".git directory",
+          "Git configuration"
+        ]
+      },
+      {
+        "title": "Essential Commands",
+        "topics": [
+          "git init",
+          "git clone",
+          "git status",
+          "git add",
+          "git commit",
+          "git push",
+          "git pull",
+          "git fetch",
+          "git log",
+          "git diff",
+          "git reset",
+          "git restore",
+          "git stash"
+        ]
+      },
+      {
+        "title": "Branching and Merging",
+        "topics": [
+          "Branch creation",
+          "Branch switching",
+          "Merge",
+          "Fast-forward merge",
+          "Three-way merge",
+          "Rebase",
+          "Cherry-pick",
+          "Merge conflicts",
+          "Conflict resolution"
+        ]
+      },
+      {
+        "title": "Advanced Git",
+        "topics": [
+          "Interactive rebase",
+          "Squash commits",
+          "Amend commits",
+          "Revert vs reset",
+          "Soft vs mixed vs hard reset",
+          "Reflog",
+          "Tags",
+          "Worktrees",
+          "Bisect",
+          "Submodules",
+          "Hooks"
+        ]
+      },
+      {
+        "title": "Team Workflows",
+        "topics": [
+          "Feature branch workflow",
+          "Git Flow",
+          "Trunk-based development",
+          "Pull requests",
+          "Code reviews",
+          "Branch protection",
+          "Release management",
+          "Hotfix workflows"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Merge vs rebase",
+          "Reset vs revert",
+          "Fetch vs pull",
+          "Cherry-pick",
+          "Conflict resolution",
+          "Recover deleted commits",
+          "Worktree scenarios"
+        ]
+      }
+    ],
+    "Docker": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is Docker?",
+          "Containers vs virtual machines",
+          "Docker architecture",
+          "Docker Engine",
+          "Docker Client",
+          "Docker Daemon",
+          "Images",
+          "Containers",
+          "Registries",
+          "Docker Hub"
+        ]
+      },
+      {
+        "title": "Docker Commands",
+        "topics": [
+          "docker pull",
+          "docker build",
+          "docker run",
+          "docker ps",
+          "docker stop",
+          "docker start",
+          "docker restart",
+          "docker rm",
+          "docker rmi",
+          "docker logs",
+          "docker exec",
+          "docker inspect"
+        ]
+      },
+      {
+        "title": "Dockerfiles",
+        "topics": [
+          "FROM",
+          "RUN",
+          "COPY",
+          "ADD",
+          "WORKDIR",
+          "ENV",
+          "ARG",
+          "EXPOSE",
+          "CMD",
+          "ENTRYPOINT",
+          "Layer caching",
+          "Multi-stage builds"
+        ]
+      },
+      {
+        "title": "Storage and Networking",
+        "topics": [
+          "Volumes",
+          "Bind mounts",
+          "tmpfs",
+          "Bridge network",
+          "Host network",
+          "Port mapping",
+          "Container communication",
+          "DNS",
+          "Network isolation"
+        ]
+      },
+      {
+        "title": "Docker Compose",
+        "topics": [
+          "docker-compose.yml",
+          "Services",
+          "Networks",
+          "Volumes",
+          "Environment variables",
+          "Dependencies",
+          "Health checks",
+          "Multi-container applications"
+        ]
+      },
+      {
+        "title": "Advanced Docker",
+        "topics": [
+          "Image optimization",
+          "Security",
+          "Non-root containers",
+          "Image scanning",
+          "Container limits",
+          "Resource management",
+          "Docker BuildKit",
+          "Container debugging"
+        ]
+      },
+      {
+        "title": "Practical Projects",
+        "topics": [
+          "Dockerize React application",
+          "Dockerize Node.js backend",
+          "Run MySQL container",
+          "Connect backend to database",
+          "Use Docker Compose",
+          "Build production images",
+          "Deploy containerized applications"
+        ]
+      }
+    ],
+    "Postman": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is Postman?",
+          "HTTP requests",
+          "Collections",
+          "Workspaces",
+          "Environments",
+          "Variables",
+          "Headers",
+          "Query parameters",
+          "Request body",
+          "Authentication"
+        ]
+      },
+      {
+        "title": "Request Types",
+        "topics": [
+          "GET",
+          "POST",
+          "PUT",
+          "PATCH",
+          "DELETE",
+          "Form-data",
+          "URL-encoded",
+          "Raw JSON",
+          "File uploads",
+          "Authorization headers"
+        ]
+      },
+      {
+        "title": "Variables",
+        "topics": [
+          "Global variables",
+          "Collection variables",
+          "Environment variables",
+          "Local variables",
+          "Variable scopes",
+          "Dynamic variables",
+          "Secret handling"
+        ]
+      },
+      {
+        "title": "Testing",
+        "topics": [
+          "Test scripts",
+          "Pre-request scripts",
+          "JavaScript in Postman",
+          "Assertions",
+          "Status code validation",
+          "Response validation",
+          "JSON schema validation",
+          "Chaining requests"
+        ]
+      },
+      {
+        "title": "Automation",
+        "topics": [
+          "Collection Runner",
+          "Data-driven testing",
+          "Newman",
+          "Automated API tests",
+          "CI/CD integration",
+          "Mock servers",
+          "Monitors"
+        ]
+      },
+      {
+        "title": "Real-World Scenarios",
+        "topics": [
+          "Test authentication",
+          "Refresh tokens",
+          "Test pagination",
+          "Validate error responses",
+          "Test APIs with dependencies",
+          "Debug failed requests",
+          "Test file uploads"
+        ]
+      }
+    ],
+    "CI/CD": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is CI/CD?",
+          "Continuous Integration",
+          "Continuous Delivery",
+          "Continuous Deployment",
+          "Build automation",
+          "Testing automation",
+          "Deployment automation",
+          "Development lifecycle"
+        ]
+      },
+      {
+        "title": "Git Workflows",
+        "topics": [
+          "Branching strategies",
+          "Pull request checks",
+          "Code reviews",
+          "Branch protection",
+          "Merge policies",
+          "Release branches"
+        ]
+      },
+      {
+        "title": "CI Pipelines",
+        "topics": [
+          "Pipeline stages",
+          "Source checkout",
+          "Dependency installation",
+          "Linting",
+          "Unit tests",
+          "Integration tests",
+          "Build process",
+          "Artifact generation",
+          "Pipeline caching"
+        ]
+      },
+      {
+        "title": "CD Pipelines",
+        "topics": [
+          "Deployment stages",
+          "Development environment",
+          "Staging environment",
+          "Production environment",
+          "Environment variables",
+          "Secrets",
+          "Deployment approvals",
+          "Automated rollback"
+        ]
+      },
+      {
+        "title": "Deployment Strategies",
+        "topics": [
+          "Rolling deployment",
+          "Blue-green deployment",
+          "Canary deployment",
+          "Recreate deployment",
+          "Feature flags",
+          "Rollback strategies"
+        ]
+      },
+      {
+        "title": "Tools",
+        "topics": [
+          "GitHub Actions",
+          "GitLab CI",
+          "Jenkins",
+          "Azure DevOps",
+          "AWS CodePipeline",
+          "Docker integration",
+          "Kubernetes fundamentals"
+        ]
+      },
+      {
+        "title": "Real-World Scenarios",
+        "topics": [
+          "Build failure",
+          "Test failure",
+          "Deployment failure",
+          "Environment configuration issues",
+          "Secret management",
+          "Rollback production release",
+          "Parallel pipeline execution"
+        ]
+      }
+    ],
+    "API integration": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "API integration architecture",
+          "REST API consumption",
+          "HTTP clients",
+          "Fetch API",
+          "Axios",
+          "Request and response handling",
+          "JSON serialization",
+          "Authentication",
+          "Headers"
+        ]
+      },
+      {
+        "title": "Frontend Integration",
+        "topics": [
+          "API calls in React",
+          "useEffect integration",
+          "Custom API hooks",
+          "Loading states",
+          "Error states",
+          "Retry mechanisms",
+          "Cancellation",
+          "Pagination",
+          "Infinite scrolling",
+          "Caching",
+          "Optimistic updates"
+        ]
+      },
+      {
+        "title": "Backend Integration",
+        "topics": [
+          "Third-party APIs",
+          "Service-to-service communication",
+          "External integrations",
+          "API clients",
+          "Request validation",
+          "Response transformation",
+          "Timeout handling",
+          "Retry strategies",
+          "Circuit breaker pattern"
+        ]
+      },
+      {
+        "title": "Advanced Scenarios",
+        "topics": [
+          "Concurrent API requests",
+          "Race conditions",
+          "Duplicate requests",
+          "Token expiration",
+          "Refresh token handling",
+          "Rate limiting",
+          "API failures",
+          "Partial failures",
+          "Data synchronization",
+          "Webhooks",
+          "Idempotency"
+        ]
+      },
+      {
+        "title": "Practical Projects",
+        "topics": [
+          "Authentication integration",
+          "Payment gateway integration",
+          "File upload integration",
+          "Third-party API integration",
+          "Real-time updates",
+          "API caching"
+        ]
+      }
+    ],
+    "Debugging": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "Types of bugs",
+          "Syntax errors",
+          "Runtime errors",
+          "Logical errors",
+          "Debugging methodology",
+          "Reproducing bugs",
+          "Root cause analysis",
+          "Logging"
+        ]
+      },
+      {
+        "title": "Browser Debugging",
+        "topics": [
+          "Chrome DevTools",
+          "Sources tab",
+          "Console tab",
+          "Network tab",
+          "Application tab",
+          "Elements tab",
+          "Breakpoints",
+          "Conditional breakpoints",
+          "Watch expressions",
+          "Call stack",
+          "Scope inspection",
+          "Async stack traces"
+        ]
+      },
+      {
+        "title": "JavaScript Debugging",
+        "topics": [
+          "Variable inspection",
+          "Closure inspection",
+          "Scope debugging",
+          "Promise debugging",
+          "Event loop debugging",
+          "Memory leak detection",
+          "Performance profiling",
+          "Source maps"
+        ]
+      },
+      {
+        "title": "React Debugging",
+        "topics": [
+          "React DevTools",
+          "Component tree",
+          "Props inspection",
+          "State inspection",
+          "Re-render debugging",
+          "Hook debugging",
+          "Context debugging",
+          "StrictMode behavior",
+          "React Profiler",
+          "Rendering performance"
+        ]
+      },
+      {
+        "title": "Backend Debugging",
+        "topics": [
+          "Node.js inspector",
+          "VS Code debugger",
+          "Breakpoints",
+          "Call stack",
+          "Async debugging",
+          "Request tracing",
+          "Database debugging",
+          "API debugging",
+          "Logs",
+          "Error stack traces"
+        ]
+      },
+      {
+        "title": "Advanced Debugging",
+        "topics": [
+          "Production debugging",
+          "Race conditions",
+          "Memory leaks",
+          "Performance bottlenecks",
+          "Network failures",
+          "Concurrency issues",
+          "Distributed tracing",
+          "Root cause analysis",
+          "Incident analysis"
+        ]
+      }
+    ],
+    "Data structures": [
+      {
+        "title": "Programming Fundamentals",
+        "topics": [
+          "Time complexity",
+          "Space complexity",
+          "Big O notation",
+          "Best, average and worst cases",
+          "Recursion",
+          "Iteration",
+          "Mathematical complexity"
+        ]
+      },
+      {
+        "title": "Arrays and Strings",
+        "topics": [
+          "Array traversal",
+          "Two pointers",
+          "Sliding window",
+          "Prefix sums",
+          "Frequency counters",
+          "String manipulation",
+          "Subarrays",
+          "Sorting-based problems"
+        ]
+      },
+      {
+        "title": "Hashing",
+        "topics": [
+          "Hash tables",
+          "Hash maps",
+          "Hash sets",
+          "Frequency maps",
+          "Collision fundamentals",
+          "Lookup optimization"
+        ]
+      },
+      {
+        "title": "Linked Lists",
+        "topics": [
+          "Singly linked lists",
+          "Doubly linked lists",
+          "Circular linked lists",
+          "Reversal",
+          "Cycle detection",
+          "Fast and slow pointers"
+        ]
+      },
+      {
+        "title": "Stacks and Queues",
+        "topics": [
+          "Stack",
+          "Queue",
+          "Circular queue",
+          "Deque",
+          "Monotonic stack",
+          "Priority queue",
+          "Expression evaluation"
+        ]
+      },
+      {
+        "title": "Searching and Sorting",
+        "topics": [
+          "Linear search",
+          "Binary search",
+          "Bubble sort",
+          "Selection sort",
+          "Insertion sort",
+          "Merge sort",
+          "Quick sort",
+          "Heap sort",
+          "Sorting complexity"
+        ]
+      },
+      {
+        "title": "Trees",
+        "topics": [
+          "Binary trees",
+          "Binary search trees",
+          "Tree traversal",
+          "Inorder",
+          "Preorder",
+          "Postorder",
+          "Level-order traversal",
+          "Height and depth",
+          "Balanced trees",
+          "Heaps",
+          "Tries"
+        ]
+      },
+      {
+        "title": "Graphs",
+        "topics": [
+          "Graph representation",
+          "Adjacency list",
+          "Adjacency matrix",
+          "BFS",
+          "DFS",
+          "Cycle detection",
+          "Topological sorting",
+          "Shortest paths",
+          "Connected components"
+        ]
+      },
+      {
+        "title": "Dynamic Programming",
+        "topics": [
+          "Memoization",
+          "Tabulation",
+          "Recurrence relations",
+          "Fibonacci",
+          "Knapsack",
+          "Longest common subsequence",
+          "Longest increasing subsequence",
+          "Grid problems"
+        ]
+      },
+      {
+        "title": "Problem-Solving Patterns",
+        "topics": [
+          "Two pointers",
+          "Sliding window",
+          "Fast and slow pointers",
+          "Binary search",
+          "Backtracking",
+          "Greedy algorithms",
+          "Divide and conquer",
+          "Dynamic programming"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Easy problems",
+          "Medium problems",
+          "Hard problems",
+          "LeetCode patterns",
+          "JavaScript implementations",
+          "Complexity analysis"
+        ]
+      }
+    ],
+    "System design": [
+      {
+        "title": "Fundamentals",
+        "topics": [
+          "What is system design?",
+          "HLD vs LLD",
+          "Functional requirements",
+          "Non-functional requirements",
+          "Scalability",
+          "Availability",
+          "Reliability",
+          "Maintainability",
+          "Performance",
+          "Latency",
+          "Throughput"
+        ]
+      },
+      {
+        "title": "Networking Fundamentals",
+        "topics": [
+          "Client-server architecture",
+          "DNS",
+          "HTTP",
+          "HTTPS",
+          "TCP",
+          "UDP",
+          "WebSockets",
+          "Reverse proxies",
+          "Load balancers",
+          "CDN",
+          "Caching"
+        ]
+      },
+      {
+        "title": "Database Design",
+        "topics": [
+          "SQL vs NoSQL",
+          "Database selection",
+          "Normalization",
+          "Denormalization",
+          "Indexing",
+          "Replication",
+          "Sharding",
+          "Partitioning",
+          "Transactions",
+          "Consistency"
+        ]
+      },
+      {
+        "title": "Architecture Patterns",
+        "topics": [
+          "Monolithic architecture",
+          "Microservices",
+          "Micro-frontends",
+          "Event-driven architecture",
+          "Layered architecture",
+          "Clean architecture",
+          "Hexagonal architecture",
+          "CQRS",
+          "Event sourcing",
+          "Serverless architecture"
+        ]
+      },
+      {
+        "title": "Distributed Systems",
+        "topics": [
+          "CAP theorem",
+          "Consistency models",
+          "Eventual consistency",
+          "Distributed transactions",
+          "Message queues",
+          "Pub/sub",
+          "Kafka fundamentals",
+          "RabbitMQ fundamentals",
+          "Circuit breaker",
+          "Retry patterns",
+          "Idempotency",
+          "Saga pattern"
+        ]
+      },
+      {
+        "title": "Scalability and Performance",
+        "topics": [
+          "Horizontal scaling",
+          "Vertical scaling",
+          "Load balancing",
+          "Caching strategies",
+          "Redis",
+          "Database optimization",
+          "Connection pooling",
+          "Rate limiting",
+          "CDN",
+          "Async processing",
+          "Background jobs"
+        ]
+      },
+      {
+        "title": "Security and Reliability",
+        "topics": [
+          "Authentication",
+          "Authorization",
+          "Encryption",
+          "Secrets management",
+          "Fault tolerance",
+          "High availability",
+          "Disaster recovery",
+          "Monitoring",
+          "Logging",
+          "Distributed tracing"
+        ]
+      },
+      {
+        "title": "Low-Level Design",
+        "topics": [
+          "SOLID principles",
+          "Design patterns",
+          "Factory",
+          "Singleton",
+          "Strategy",
+          "Observer",
+          "Adapter",
+          "Dependency injection",
+          "Class relationships",
+          "UML diagrams",
+          "Object-oriented design"
+        ]
+      },
+      {
+        "title": "System Design Practice",
+        "topics": [
+          "URL shortener",
+          "E-commerce application",
+          "Chat application",
+          "Notification system",
+          "File storage service",
+          "Rate limiter",
+          "News feed",
+          "Authentication service",
+          "Logging platform",
+          "Analytics dashboard"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "Requirements gathering",
+          "Capacity estimation",
+          "API design",
+          "Database schema design",
+          "Architecture diagrams",
+          "Trade-off analysis",
+          "Bottleneck identification",
+          "Scaling strategies"
+        ]
+      }
+    ],
+    "AI/LLM integration": [
+      {
+        "title": "AI Fundamentals",
+        "topics": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Deep Learning",
+          "Generative AI",
+          "Large Language Models",
+          "Tokens",
+          "Context windows",
+          "Parameters",
+          "Training vs inference",
+          "Model limitations",
+          "Hallucinations"
+        ]
+      },
+      {
+        "title": "LLM Fundamentals",
+        "topics": [
+          "Transformer architecture",
+          "Attention mechanism",
+          "Embeddings",
+          "Tokenization",
+          "Temperature",
+          "Top-p",
+          "Top-k",
+          "Context length",
+          "Model selection",
+          "Open-source vs hosted models"
+        ]
+      },
+      {
+        "title": "Prompt Engineering",
+        "topics": [
+          "System prompts",
+          "User prompts",
+          "Few-shot prompting",
+          "Zero-shot prompting",
+          "Chain-of-thought concepts",
+          "Structured output",
+          "JSON output",
+          "Prompt templates",
+          "Prompt versioning",
+          "Prompt evaluation",
+          "Guardrails"
+        ]
+      },
+      {
+        "title": "LLM API Integration",
+        "topics": [
+          "OpenAI API fundamentals",
+          "Anthropic API fundamentals",
+          "Gemini API fundamentals",
+          "API authentication",
+          "Request and response handling",
+          "Streaming responses",
+          "Token usage",
+          "Rate limits",
+          "Retry handling",
+          "Error handling",
+          "Cost optimization"
+        ]
+      },
+      {
+        "title": "Embeddings and Vector Databases",
+        "topics": [
+          "What are embeddings?",
+          "Vector similarity",
+          "Cosine similarity",
+          "Semantic search",
+          "Vector databases",
+          "Pinecone",
+          "Chroma",
+          "FAISS",
+          "pgvector",
+          "Indexing and retrieval"
+        ]
+      },
+      {
+        "title": "RAG",
+        "topics": [
+          "Retrieval-Augmented Generation",
+          "Document ingestion",
+          "Text chunking",
+          "Embedding generation",
+          "Vector storage",
+          "Retrieval",
+          "Reranking",
+          "Context injection",
+          "Response generation",
+          "RAG evaluation",
+          "Retrieval optimization"
+        ]
+      },
+      {
+        "title": "AI Agents",
+        "topics": [
+          "What are AI agents?",
+          "Tools and function calling",
+          "Tool selection",
+          "Agent workflows",
+          "Planning",
+          "Memory",
+          "Multi-agent systems",
+          "Human-in-the-loop",
+          "Agent evaluation",
+          "Failure handling"
+        ]
+      },
+      {
+        "title": "Frameworks",
+        "topics": [
+          "LangChain",
+          "LangGraph",
+          "LlamaIndex",
+          "Semantic Kernel",
+          "Framework vs direct API integration"
+        ]
+      },
+      {
+        "title": "Production AI",
+        "topics": [
+          "Streaming",
+          "Caching",
+          "Cost monitoring",
+          "Rate limiting",
+          "Prompt injection",
+          "Data privacy",
+          "Sensitive data handling",
+          "Output validation",
+          "Hallucination mitigation",
+          "Evaluation",
+          "Observability",
+          "Model versioning",
+          "Guardrails"
+        ]
+      },
+      {
+        "title": "Practical Projects",
+        "topics": [
+          "AI chatbot",
+          "Document Q&A application",
+          "RAG-based knowledge assistant",
+          "AI-powered search",
+          "Text summarization",
+          "AI API integration in React",
+          "Node.js LLM backend",
+          "Tool-calling assistant",
+          "AI-powered analytics assistant"
+        ]
+      },
+      {
+        "title": "Interview Preparation",
+        "topics": [
+          "LLM vs traditional ML",
+          "RAG architecture",
+          "Embeddings",
+          "Vector databases",
+          "Prompt engineering",
+          "Function calling",
+          "Agents vs workflows",
+          "Hallucinations",
+          "AI security",
+          "LLM cost optimization"
+        ]
+      }
+    ]
+  },
+  "steps": [
+    "Understand the fundamentals.",
+    "Learn internal working and architecture.",
+    "Study syntax and implementation.",
+    "Write practical code examples.",
+    "Solve output-based questions.",
+    "Solve beginner, intermediate and advanced interview questions.",
+    "Practice real-world scenarios.",
+    "Debug broken code.",
+    "Build at least one practical implementation.",
+    "Revise and take a topic assessment."
+  ],
+  "projects": [
+    {
+      "title": "Full-stack e-commerce application",
+      "stack": "React + TypeScript + Node.js + MySQL + TypeORM"
+    },
+    {
+      "title": "Analytics dashboard",
+      "stack": "React + Node.js + SQL + Microsoft Fabric + Power BI"
+    },
+    {
+      "title": "Micro-frontend application",
+      "stack": "React + Module Federation + Independent deployments"
+    },
+    {
+      "title": "AI-powered knowledge assistant",
+      "stack": "React + Node.js + LLM API + RAG + Vector Database"
+    },
+    {
+      "title": "Production-ready deployment",
+      "stack": "Docker + AWS + CI/CD + Monitoring"
+    }
+  ],
+  "goals": [
+    "Build scalable frontend applications.",
+    "Design and implement backend APIs.",
+    "Work confidently with relational and NoSQL databases.",
+    "Understand cloud and data platforms.",
+    "Debug production-level issues.",
+    "Design scalable systems.",
+    "Integrate AI capabilities into applications.",
+    "Explain technical decisions in interviews.",
+    "Own features end-to-end."
+  ]
+}
